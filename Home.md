@@ -11,5 +11,6 @@ There are some great stories tucked away in the history of chemistry. My persona
 * This project is not a textbook, nor is it a replacement for [Wikipedia](https://www.wikipedia.org) or the [UC Davis ChemWiki](http://chemwiki.ucdavis.edu). If you are looking for explanations of chemistry concepts, check the cited literature, or the wikis linked above.
 * This project is not a storeroom for books and papers, though public domain works may be available directly. Citations for and links to original literature will be provided.
 * This project is not a replacement for the work done by [Carmen Giunta](http://web.lemoyne.edu/giunta/), the [ChemTeam](http://www.chemteam.info/Chem-History/Classic-Papers-Menu.html), or other historians and collectors of classic chemistry papers.
+
 # About Me
 I'm a chemistry professor at a small, private liberal arts school. I teach general and analytical chemistry.
