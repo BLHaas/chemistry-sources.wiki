@@ -18,4 +18,4 @@ There are some great stories tucked away in the history of chemistry. My persona
 * This project is not a replacement for the work done by [Carmen Giunta](http://web.lemoyne.edu/giunta/), the [ChemTeam](http://www.chemteam.info/Chem-History/Classic-Papers-Menu.html), or other historians and collectors of classic chemistry papers.
 
 # About Me
-I'm a chemistry professor at a small, private liberal arts school. I teach general and analytical chemistry.
+I'm a chemistry professor at a small, private liberal arts university. I teach general and analytical chemistry.
